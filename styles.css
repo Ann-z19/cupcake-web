@@ -1,0 +1,238 @@
+
+*{
+	font-family: Montserrat, sans-serif;
+	font-size: 18px;
+	line-height: 1.35;
+	color: #222;
+	box-sizing: border-box;
+}
+
+img{
+	display: block;
+	margin: 0 auto;
+}
+
+h1{
+	font-size: 40px;
+}
+
+p{
+	max-width: 65ch;
+	margin: 0 auto;
+	padding: 16px;
+}
+
+a{
+	display: block;
+	padding: 16px;
+}
+
+main{
+	width: 1024px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+	gap: 1em;
+}
+
+header{
+	background-color: #222;
+	padding: 16px;
+	margin: 0 0 16px 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	color: #fff;
+	border-bottom: 8px solid #bdecfc;
+}
+
+footer{
+	background-color: #222;
+	padding: 16px;
+	margin: 16px 0 0 0;
+	color: #fff;
+	border-top: 8px solid #bdecfc;
+}
+
+body{
+	margin: 0;
+}
+
+h2{
+	font-size: 1.75em;
+	text-align: center;
+	margin: 32px 0 16px 0;
+}
+
+h3{
+	font-size: 1.17em;
+	text-align: center;
+	margin: 16px 0; 
+}
+
+address{
+	font-style: normal;
+	margin-left: 32px;
+}
+
+
+.frosting{
+	font-size: 1.17em;
+	display: block;
+	text-align: center;
+	margin: 16px 0;
+}
+
+.price{
+	font-weight: bold;
+}
+
+
+#cupcakes{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1em;
+}
+
+#intro{
+	grid-column: 1/-1;
+	width: 100%;
+	margin: 0 auto;
+	padding: 16px 0;
+	border-bottom: 8px dotted #bdecfc;
+}
+
+#contact{
+	width: 344px;
+}
+
+#sarah{
+	width: 80%;
+	height: auto;
+	margin: 0 auto;
+}
+
+
+a img{
+	background-color: #222;
+	border-radius: 50%;
+}
+
+nav li{
+	list-style-type: none;
+	display: inline-block;
+}
+
+nav a{
+	text-decoration-color: #bdecfc;
+	color: #fff;
+	font-size: 20px;
+	font-weight: bold;
+	margin: 0 1em;
+}
+
+#cupcakes img{
+	filter: grayscale(90%);
+	transition: filter 2s;
+}
+
+#contact section{
+	padding: 16px 0;
+}
+
+address a{
+	padding-left: 0;
+}
+
+h1,h2,h3{
+	text-align: center;
+}
+
+h1, footer p{
+	color: #fff;
+}
+
+
+#cupcakes > p, #cupcakes > h2{
+	grid-column: 1/-1;
+}
+
+footer > p{
+	width: fit-content;
+}
+
+
+h3 ~ p{
+	font-size: 16px;
+}
+
+img ~ span{
+	padding-left: 16px;
+}
+
+
+section + a[aria-label]{
+	display: flex;
+	align-items: center;
+	height: 80px;
+	width: 80px;
+	margin-left: 24px;
+}
+
+
+a.social-media > img{
+	display: inline-block;
+}
+
+
+
+nav a:hover{
+	text-decoration: none;
+	background-color: #bdecfc;
+	color: #222;
+}
+
+#cupcakes img:hover{
+	filter: grayscale(0);
+}
+
+
+footer p:last-child{
+	font-size: 14px;
+}	
+
+
+ul:last-of-type{
+	list-style-type: none;
+}
+
+
+header:first-child{
+	padding-left: 64px;
+}
+
+
+#contact section:fitst-of-type{
+	padding: 16px 0;
+}
+
+#contact img:first-of-type{
+	margin: 32px auto;
+	filter: grayscale(100%);
+}
+
+
+a:focus{
+	outline: 4px solid #bdecfc;
+	text-decoration: none;
+}
+
+
+img:only-child{
+	display: inline-block;
+}	
+
+nav a:visited{
+	text-decoration-color: #f4c9c3;
+}
+
